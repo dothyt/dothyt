@@ -1,0 +1,24 @@
+:root {
+	--text: #353535;
+	--muted: #666;
+	--link: #069;
+	--sans: 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif;
+	--serif: 'Libre Baskerville', 'Times New Roman', Times, serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	color: var(--text);
+	font-family: var(--sans);
+	line-height: 1.5;
+	margin: 0;
+	-webkit-text-size-adjust: 100%;
+}
+
+a {
+	color: var(--link);
+	text-decoration: none;
+}

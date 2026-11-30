@@ -1,7 +1,3 @@
----
-layout: about
----
-
 # About Me
 
 I am a 6th year PhD student from [Wuklab](https://wuklab.io/) at UCSD CSE,
@@ -37,7 +33,7 @@ Specifically applying modern neural network method to solve traditional system p
 - [**Clio: a hardware-software co-designed disaggregated memory system**](https://dl.acm.org/doi/abs/10.1145/3503222.3507762) <br>
   Zhiyuan Guo, Yizhou Shan, Xuhao Luo, **Yutong Huang**, Yiying Zhang <br>
   Proceedings of the 27th ACM International Conference on Architectural Support for Programming Languages and Operating Systems
-  ([ASPLOS '22](https://asplos-conference.org/asplos2022/index.html))
+  ([ASPLOS ’22](https://asplos-conference.org/asplos2022/index.html))
 
 - [**Learned: Operating Systems**](https://cseweb.ucsd.edu/~yiying/LearnedOS-OSR19.pdf) <br>
   Yiying Zhang, **Yutong Huang**  <br>
